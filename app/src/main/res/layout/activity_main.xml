@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+    <Button
+        android:id="@+id/pierwszy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ukryj pierwszy fragment"
+        android:onClick="ukryj1"/>
+    <Button
+        android:id="@+id/drugi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ukryj drugi fragment"
+        android:onClick="ukryj2"/>
+    <Button
+        android:id="@+id/trzeci"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ukryj trzeci fragment"
+        android:onClick="ukryj3"/>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <fragment
+            android:id="@+id/fragment1"
+            android:name="com.example.fragmenty.fragment1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <fragment
+            android:id="@+id/fragment2"
+            android:name="com.example.fragmenty.fragment2"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+    <fragment
+        android:id="@+id/fragment3"
+        android:name="com.example.fragmenty.fragment3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>
